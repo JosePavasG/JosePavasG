@@ -21,19 +21,19 @@ I build complete pieces of technology: I find a real need, then design the enclo
     <td width="50%" valign="top">
       <a href="assets/render-node-v3.2.jpg"><img alt="3D render of the Sento Node v3.2 AC printed circuit board" src="assets/render-node-v3.2.jpg"></a>
       <br><b>Sento Node v3.2 AC</b> ¹<br>
-      <sub>Mains-powered IoT node PCB, designed in Altium Designer</sub>
+      <sub>IoT node PCB (AC version), designed in Altium Designer</sub>
     </td>
     <td width="50%" valign="top">
       <a href="assets/render-node-expander.jpg"><img alt="3D render of the Node Expander v1.0 printed circuit board" src="assets/render-node-expander.jpg"></a>
       <br><b>Node Expander v1.0</b> ¹<br>
-      <sub>I/O expansion board with USB-C, PicoBlade and JST connectors</sub>
+      <sub>Expansion board for the IoT node</sub>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
       <a href="assets/render-node-v5-enclosure.jpg"><img alt="3D render of the Node v5 enclosure, base and lid" src="assets/render-node-v5-enclosure.jpg"></a>
       <br><b>Node v5 enclosure</b> ¹<br>
-      <sub>Field enclosure for the IoT node, modeled in Fusion 360</sub>
+      <sub>Enclosure base and lid for the IoT node</sub>
     </td>
     <td width="50%" valign="top">
       <a href="assets/render-hit-1000.jpg"><img alt="3D render of the HIT-1000 heat insert press on an aluminium profile" src="assets/render-hit-1000.jpg"></a>

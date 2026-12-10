@@ -19,21 +19,21 @@ I build complete pieces of technology: I find a real need, then design the enclo
 <table>
   <tr>
     <td width="50%" valign="top">
-      <a href="assets/render-node-v3.2.jpg"><img alt="3D render of the Sento Node v3.2 AC printed circuit board" src="assets/render-node-v3.2.jpg"></a>
-      <br><b>Sento Node v3.2 AC</b> ¹<br>
-      <sub>IoT node PCB (AC version), designed in Altium Designer</sub>
+      <a href="assets/render-gw-standalone.jpg"><img alt="3D render of the GW Standalone gateway printed circuit board" src="assets/render-gw-standalone.jpg"></a>
+      <br><b>GW Standalone</b> ¹<br>
+      <sub>Standalone IoT gateway PCB, designed in Altium Designer</sub>
     </td>
     <td width="50%" valign="top">
-      <a href="assets/render-node-expander.jpg"><img alt="3D render of the Node Expander v1.0 printed circuit board" src="assets/render-node-expander.jpg"></a>
-      <br><b>Node Expander v1.0</b> ¹<br>
-      <sub>Expansion board for the IoT node</sub>
+      <a href="assets/render-spare-it.jpg"><img alt="3D render of the Spare-It printed circuit board with a Microchip MCU and RF module" src="assets/render-spare-it.jpg"></a>
+      <br><b>Spare-It board</b> ¹<br>
+      <sub>PCB with a Microchip MCU and an RF Solutions radio module, designed in Altium Designer</sub>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <a href="assets/render-node-v5-enclosure.jpg"><img alt="3D render of the Node v5 enclosure, base and lid" src="assets/render-node-v5-enclosure.jpg"></a>
-      <br><b>Node v5 enclosure</b> ¹<br>
-      <sub>Enclosure base and lid for the IoT node</sub>
+      <a href="assets/render-node-expander.jpg"><img alt="3D render of the Node Expander v1.0 printed circuit board" src="assets/render-node-expander.jpg"></a>
+      <br><b>Node Expander v1.0</b> ¹<br>
+      <sub>Expansion board for the IoT node</sub>
     </td>
     <td width="50%" valign="top">
       <a href="assets/render-hit-1000.jpg"><img alt="3D render of the HIT-1000 heat insert press on an aluminium profile" src="assets/render-hit-1000.jpg"></a>
@@ -42,20 +42,15 @@ I build complete pieces of technology: I find a real need, then design the enclo
     </td>
   </tr>
   <tr>
-    <td width="50%" valign="top">
+    <td width="100%" valign="top" colspan="2">
       <a href="assets/hit-1000-assembly.png"><img alt="ISO assembly drawing of the HIT-1000 heat insert press with parts list" src="assets/hit-1000-assembly.png"></a>
       <br><b>HIT-1000 assembly drawing</b> ¹<br>
       <sub>Generated from the STEP file with <a href="https://github.com/JosePavasG/technical-drawings">technical-drawings</a></sub>
     </td>
-    <td width="50%" valign="top">
-      <a href="https://github.com/JosePavasG/room-sign-pocketchip"><img alt="Room sign countdown ring layout showing 25 minutes left in a meeting" src="https://github.com/JosePavasG/room-sign-pocketchip/raw/main/docs/screenshots/ring.png"></a>
-      <br><b>Room sign UI</b> ¹<br>
-      <sub>One of eight layouts of the PocketCHIP meeting-room sign</sub>
-    </td>
   </tr>
 </table>
 
-<sub>¹ Renders and screenshots. The hardware, designs, drawings and branding marked with ¹ are the intellectual property of <b>SENTO S.A.S.</b> They are shown here only as samples of my work and may not be reused or reproduced.</sub>
+<sub>¹ 3D renders and drawings. The hardware, designs, drawings and branding marked with ¹ are the intellectual property of <b>SENTO S.A.S.</b> They are shown here only as samples of my work and may not be reused or reproduced.</sub>
 
 ---
 

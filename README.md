@@ -19,43 +19,43 @@ I build complete pieces of technology: I find a real need, then design the enclo
 <table>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://github.com/JosePavasG/room-sign-pocketchip"><img alt="PocketCHIP showing a free meeting room on its screen" src="assets/pocketchip.jpg"></a>
-      <br><b>Room sign on a PocketCHIP</b> ¹<br>
-      <sub>Python on embedded Linux, reading a Google Calendar room</sub>
+      <a href="assets/render-node-v3.2.jpg"><img alt="3D render of the Sento Node v3.2 AC printed circuit board" src="assets/render-node-v3.2.jpg"></a>
+      <br><b>Sento Node v3.2 AC</b> ¹<br>
+      <sub>Mains-powered IoT node PCB, designed in Altium Designer</sub>
     </td>
     <td width="50%" valign="top">
-      <a href="assets/vantu-iot-hub.jpg"><img alt="Vantu IoT Hub v3.2.0 printed circuit board" src="assets/vantu-iot-hub.jpg"></a>
-      <br><b>Vantu IoT Hub v3.2.0</b> ¹<br>
-      <sub>IoT gateway board: power stage, RTC, M.2 sockets, I²C/UART/SPI buses</sub>
+      <a href="assets/render-node-expander.jpg"><img alt="3D render of the Node Expander v1.0 printed circuit board" src="assets/render-node-expander.jpg"></a>
+      <br><b>Node Expander v1.0</b> ¹<br>
+      <sub>I/O expansion board with USB-C, PicoBlade and JST connectors</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="assets/render-node-v5-enclosure.jpg"><img alt="3D render of the Node v5 enclosure, base and lid" src="assets/render-node-v5-enclosure.jpg"></a>
+      <br><b>Node v5 enclosure</b> ¹<br>
+      <sub>Field enclosure for the IoT node, modeled in Fusion 360</sub>
+    </td>
+    <td width="50%" valign="top">
+      <a href="assets/render-hit-1000.jpg"><img alt="3D render of the HIT-1000 heat insert press on an aluminium profile" src="assets/render-hit-1000.jpg"></a>
+      <br><b>HIT-1000 heat insert press</b> ¹<br>
+      <sub>Lever press for heat-set inserts, 3D printed in ASA/ABS</sub>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
       <a href="assets/hit-1000-assembly.png"><img alt="ISO assembly drawing of the HIT-1000 heat insert press with parts list" src="assets/hit-1000-assembly.png"></a>
-      <br><b>HIT-1000 heat insert press</b> ¹<br>
-      <sub>Designed in Fusion 360; drawing generated with <a href="https://github.com/JosePavasG/technical-drawings">technical-drawings</a></sub>
+      <br><b>HIT-1000 assembly drawing</b> ¹<br>
+      <sub>Generated from the STEP file with <a href="https://github.com/JosePavasG/technical-drawings">technical-drawings</a></sub>
     </td>
     <td width="50%" valign="top">
-      <a href="https://github.com/JosePavasG/technical-drawings"><img alt="Exploded view drawing of a button housing" src="https://github.com/JosePavasG/technical-drawings/raw/main/docs/examples/button_2_exploded.png"></a>
-      <br><b>Exploded view with assembly sequence</b><br>
-      <sub>Generated from a STEP file by the technical-drawings Claude skill</sub>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <a href="https://github.com/JosePavasG/room-sign-epaper"><img alt="ePaper room sign showing a free meeting room and the next booking" src="https://github.com/JosePavasG/room-sign-epaper/raw/main/docs/screenshots/free.png"></a>
-      <br><b>ePaper room sign</b> ¹<br>
-      <sub>MicroPython on a XIAO ESP32-S3; refreshes only when a booking changes</sub>
-    </td>
-    <td width="50%" valign="top">
-      <a href="https://github.com/JosePavasG/room-sign-pocketchip"><img alt="PocketCHIP room sign ring layout counting down 25 minutes left in a meeting" src="https://github.com/JosePavasG/room-sign-pocketchip/raw/main/docs/screenshots/ring.png"></a>
-      <br><b>Countdown ring layout</b> ¹<br>
-      <sub>One of eight PocketCHIP layouts, in the Sento brand colours</sub>
+      <a href="https://github.com/JosePavasG/room-sign-pocketchip"><img alt="Room sign countdown ring layout showing 25 minutes left in a meeting" src="https://github.com/JosePavasG/room-sign-pocketchip/raw/main/docs/screenshots/ring.png"></a>
+      <br><b>Room sign UI</b> ¹<br>
+      <sub>One of eight layouts of the PocketCHIP meeting-room sign</sub>
     </td>
   </tr>
 </table>
 
-<sub>¹ The hardware, designs, drawings and branding marked with ¹ are the intellectual property of <b>SENTO S.A.S.</b> They are shown here only as samples of my work and may not be reused or reproduced.</sub>
+<sub>¹ Renders and screenshots. The hardware, designs, drawings and branding marked with ¹ are the intellectual property of <b>SENTO S.A.S.</b> They are shown here only as samples of my work and may not be reused or reproduced.</sub>
 
 ---
 

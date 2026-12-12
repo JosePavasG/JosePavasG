@@ -68,11 +68,11 @@ I build complete pieces of technology: I find a real need, then design the enclo
 ### 🕒 Recently updated
 
 <!-- RECENT:START -->
+- [**room-sign-epaper**](https://github.com/JosePavasG/room-sign-epaper): Meeting-room door sign on a 4.2 inch ePaper panel (XIAO ESP32-S3, MicroPython): refreshes only when a booking changes <sub>· 2026-12-11</sub>
 - [**ifm-led-sim**](https://github.com/JosePavasG/ifm-led-sim): LED and setup-mode simulator for the Sento IFM node <sub>· 2026-12-10</sub>
 - [**design-pavas-redirect**](https://github.com/JosePavasG/design-pavas-redirect): Redirect from design.pavas.io to the design gallery <sub>· 2026-12-10</sub>
 - [**Altium_Component_Library**](https://github.com/JosePavasG/Altium_Component_Library): Altium Designer component library: schematic symbols and matching PCB footprints <sub>· 2026-12-10</sub>
 - [**room-sign-pocketchip**](https://github.com/JosePavasG/room-sign-pocketchip): Meeting-room door sign on a PocketCHIP: free / soon / busy from a Google Calendar room, Sento brand <sub>· 2026-12-10</sub>
-- [**room-sign-epaper**](https://github.com/JosePavasG/room-sign-epaper): Meeting-room door sign on a 4.2 inch ePaper panel (XIAO ESP32-S3, MicroPython): refreshes only when a booking changes <sub>· 2026-12-10</sub>
 <!-- RECENT:END -->
 
 ---

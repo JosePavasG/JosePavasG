@@ -11,18 +11,19 @@ from pathlib import Path
 
 README = Path(__file__).resolve().parent.parent / "README.md"
 PROFILE_REPO = "JosePavasG"
-LIMIT = 5
+SKIP = {PROFILE_REPO, "design-pavas-redirect"}
+LIMIT = 3
 
 
 def build_block(repos: list[dict]) -> str:
     """Return the markdown list for the most recently pushed public repos."""
     rows = []
     for repo in repos:
-        if repo["fork"] or repo["archived"] or repo["name"] == PROFILE_REPO:
+        if repo["fork"] or repo["archived"] or repo["name"] in SKIP:
             continue
         description = repo.get("description") or "No description yet"
         pushed = repo["pushed_at"][:10]
-        rows.append(f"- [**{repo['name']}**]({repo['html_url']}): {description} <sub>· {pushed}</sub>")
+        rows.append(f"- [**{repo['name']}**]({repo['html_url']}): {description} <sub>({pushed})</sub>")
         if len(rows) == LIMIT:
             break
     return "\n".join(rows)

@@ -68,11 +68,9 @@ I build complete pieces of technology: I find a real need, then design the enclo
 ### 🕒 Recently updated
 
 <!-- RECENT:START -->
-- [**herdr-workbench**](https://github.com/JosePavasG/herdr-workbench): Spaces, sessions history and usage mods for the Herdr app <sub>· 2026-12-29</sub>
-- [**pavas-innovations**](https://github.com/JosePavasG/pavas-innovations): PAVAS INNOVATIONS: electrónica, firmware y diseño mecánico 3D <sub>· 2026-12-26</sub>
-- [**room-sign-epaper**](https://github.com/JosePavasG/room-sign-epaper): Meeting-room door sign on a 4.2 inch ePaper panel (XIAO ESP32-S3, MicroPython): refreshes only when a booking changes <sub>· 2026-12-16</sub>
-- [**ifm-led-sim**](https://github.com/JosePavasG/ifm-led-sim): LED and setup-mode simulator for the Sento IFM node <sub>· 2026-12-10</sub>
-- [**design-pavas-redirect**](https://github.com/JosePavasG/design-pavas-redirect): Redirect from design.pavas.io to the design gallery <sub>· 2026-12-10</sub>
+- [**herdr-workbench**](https://github.com/JosePavasG/herdr-workbench): Spaces, sessions history and usage mods for the Herdr app <sub>(2026-12-29)</sub>
+- [**pavas-innovations**](https://github.com/JosePavasG/pavas-innovations): PAVAS INNOVATIONS: electrónica, firmware y diseño mecánico 3D <sub>(2026-12-26)</sub>
+- [**room-sign-epaper**](https://github.com/JosePavasG/room-sign-epaper): Meeting-room door sign on a 4.2 inch ePaper panel (XIAO ESP32-S3, MicroPython): refreshes only when a booking changes <sub>(2026-12-16)</sub>
 <!-- RECENT:END -->
 
 ---

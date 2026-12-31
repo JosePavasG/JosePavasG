@@ -86,7 +86,7 @@ I work at Sento, an industrial IoT company in Colombia, where I design sensors a
 ### Recently updated
 
 <!-- RECENT:START -->
-- [**herdr-workbench**](https://github.com/JosePavasG/herdr-workbench): Spaces, sessions history and usage mods for the Herdr app <sub>(2026-12-29)</sub>
+- [**herdr-workbench**](https://github.com/JosePavasG/herdr-workbench): Spaces, sessions history and usage mods for the Herdr app <sub>(2026-12-30)</sub>
 - [**pavas-innovations**](https://github.com/JosePavasG/pavas-innovations): PAVAS INNOVATIONS: electrónica, firmware y diseño mecánico 3D <sub>(2026-12-26)</sub>
 - [**room-sign-epaper**](https://github.com/JosePavasG/room-sign-epaper): Meeting-room door sign on a 4.2 inch ePaper panel (XIAO ESP32-S3, MicroPython): refreshes only when a booking changes <sub>(2026-12-16)</sub>
 <!-- RECENT:END -->
